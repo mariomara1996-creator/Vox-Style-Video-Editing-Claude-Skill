@@ -1,0 +1,12 @@
+{
+  "name": "paintcut",
+  "owner": { "name": "SYBINA" },
+  "description": "Paintcut: short documentary-style films made from old paintings.",
+  "plugins": [
+    {
+      "name": "paintcut",
+      "source": "./",
+      "description": "Short vertical explainer films in a Vox-like documentary style, made from old paintings. Needs Claude Opus 5.6."
+    }
+  ]
+}

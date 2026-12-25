@@ -1,0 +1,8 @@
+{
+  "name": "paintcut",
+  "version": "1.0.0",
+  "description": "Short vertical explainer films in a Vox-like documentary style, made from old paintings. Needs Claude Opus 5.6.",
+  "author": { "name": "SYBINA", "url": "https://www.instagram.com/sybina.al/" },
+  "homepage": "https://github.com/mariomara1996-creator/paintcut",
+  "license": "MIT"
+}
