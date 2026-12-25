@@ -1,6 +1,6 @@
-![Stil editimi Dokumentary (Vox Style)](assets/banner-sq.jpg)
+![Stil dokumentari (Vox)](assets/banner-sq.jpg)
 
-# Stil editimi Dokumentary (Vox Style)
+# Stil dokumentari (Vox)
 
 Kthe një pyetje që të habit në një film të shkurtër ku pikturat e vjetra lëvizin. Ky është një skill pa pagesë për Claude, me emrin **Paintcut**. Ti jep pyetjen. Ai të ndihmon të bësh një film vertikal prej 30 deri në 45 sekondash për TikTok, Reels ose Shorts: njerëz të prerë nga piktura, harta, një narrator, efekte zanore dhe një fund që lidhet me fillimin.
 
