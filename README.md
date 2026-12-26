@@ -9,6 +9,13 @@ Mëso si të shkruash promptin dhe si ta montosh videon në stilin e një dokume
 > [!IMPORTANT]
 > **Ky skill kërkon Claude Opus 5.6.** Zgjidhe këtë model para se të fillosh. Në aplikacion e gjen te lista e modeleve, poshtë kutisë së chat-it. Në terminal shkruaj `/model`.
 
+<table>
+<tr>
+<td width="34%"><a href="films/stili-i-ri.mp4"><img src="assets/stili-i-ri.webp" alt="Skenë prove me Lincoln, hartë, halftone dhe të verdhë"></a></td>
+<td width="66%" valign="top"><b>Pamja që jep prompti</b><br><br>Bardh e zi, halftone, harta dhe e verdha vetëm për theksin.<br><br>Kjo është një skenë prove 7 sekonda, pa zë, e bërë në EffectCraft. <a href="films/stili-i-ri.mp4"><b>▶ Hape të plotë</b></a></td>
+</tr>
+</table>
+
 ## Tre filma në këtë stil
 
 Kliko mbi një film për ta hapur të plotë, me zë. Filmat janë në anglisht.
@@ -49,6 +56,10 @@ Para çdo komande më shpjego shkurt çfarë bën.
 ```
 
 Kur mbaron, hap një sesion të ri (**New session**).
+
+Regjistrim ekrani: dy komandat që Claude bën për ty. [Hape si video](films/hapat/1-instalimi.mp4).
+
+[![Instalimi i skill-it në ekran](assets/1-instalimi.webp)](films/hapat/1-instalimi.mp4)
 
 ### Me terminal
 
@@ -94,13 +105,23 @@ claude plugin install paintcut@paintcut
 
 Pasi të lidhet EffectCraft, hap një sesion të ri në të njëjtin folder, që Claude ta shohë. Në terminal, mbyll Claude Code dhe shkruaj `claude --continue --model claude-opus-5-6`.
 
+### Hapi 6: çfarë bën Claude
+
+Claude e ndan pamjen në shtresa. Kur kamera lëviz, shtresat afër lëvizin më shumë se ato larg. [Hape si video](films/hapat/3-shtresat.mp4).
+
+[![Shtresat e një skene në EffectCraft](assets/3-shtresat.webp)](films/hapat/3-shtresat.mp4)
+
 ### Hapi 8: çfarë merr
 
-Videon MP4, projektin e EffectCraft që mund ta ndryshosh, listën e burimeve dhe një rresht me kreditet për poshtë postimit.
+Videon MP4, projektin e EffectCraft që mund ta ndryshosh, listën e burimeve dhe një rresht me kreditet për poshtë postimit. Eksporti këtu është përshpejtuar 16 herë. [Hape si video](films/hapat/5-eksporti.mp4).
+
+[![Eksporti në MP4](assets/5-eksporti.webp)](films/hapat/5-eksporti.mp4)
 
 ## Si ta shkruash promptin
 
 Kopjo këtë prompt dhe ndrysho vetëm pjesët në kllapa. Çdo rresht kontrollon një pjesë të videos.
+
+[![Prompti në Claude Code](assets/2-prompti.webp)](films/hapat/2-prompti.mp4)
 
 ```text
 /paintcut:paintcut
@@ -139,6 +160,10 @@ Rreshti i fundit është më i rëndësishmi: fjalët ndryshohen lehtë në sken
 ## Si ta montosh videon
 
 Shiko draftin në telefon dhe korrigjo një skenë në një kohë. Formula: **numri i skenës + çfarë sheh + çfarë do.**
+
+E njëjta skenë para dhe pas një korrigjimi. [Hape si video](films/hapat/4-korrigjimi.mp4).
+
+[![Skena para dhe pas korrigjimit](assets/4-korrigjimi.webp)](films/hapat/4-korrigjimi.mp4)
 
 | Pjesa e montazhit | Çfarë i shkruan Claude |
 | --- | --- |
@@ -182,7 +207,7 @@ Nëse skill-i del gri, ndiz code execution te **Settings**, në pjesën **Capabi
 
 ## Mirë ta dish
 
-- Ky është versioni 1. Instalimi është testuar vetëm nga një kopje lokale dhe ende askush nuk ka bërë një film të ri me këtë paketë. Prit që të duhet të korrigjosh disa gjëra dhe [na shkruaj çfarë nuk punoi](https://github.com/mariomara1996-creator/paintcut/issues).
+- Ky është versioni 1. Instalimi nga GitHub është provuar vetëm në një kompjuter Linux dhe ende askush nuk ka bërë një film të plotë me këtë paketë. Prit që të duhet të korrigjosh disa gjëra dhe [na shkruaj çfarë nuk punoi](https://github.com/mariomara1996-creator/paintcut/issues).
 - Plugin-i është [një file me udhëzime](skills/paintcut/SKILL.md) që mund ta lexosh. Udhëzimet janë në anglisht, por me Claude mund të flasësh shqip. Nuk ka skripte dhe nuk dërgon të dhëna.
 - Kontrollo licencën e çdo pikture, tingulli dhe zëri që përdor.
 - Ky projekt nuk ka lidhje me Vox, Anthropic ose krijuesit e EffectCraft.

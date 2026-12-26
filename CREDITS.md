@@ -1,6 +1,6 @@
 # Picture credits
 
-The films in `films/` and their moving previews come from work made for Roman Wonders, a tour company in Rome. They are here to show the style and are not covered by the MIT licence. The pictures inside them keep their own licences.
+The Trevi, Caesar and Pantheon films in `films/` and their moving previews come from work made for Roman Wonders, a tour company in Rome. They are here to show the style and are not covered by the MIT licence. The pictures inside them keep their own licences.
 
 ## Films
 
@@ -12,9 +12,9 @@ These are the credit lines of the films.
 
 The 22 tons in the Trevi film are coins collected between January and September 2026, as reported by [Wanted in Rome](https://www.wantedinrome.com/news/rome-tourists-toss-fewer-coins-in-trevi-fountain.html).
 
-## Banner
+## Banner and test scene
 
-The portraits were cut out, turned black and white and given halftone dots.
+The portraits were cut out, turned black and white and given halftone dots. The same pictures appear in the test scene (`films/stili-i-ri.mp4`) and in the screen recordings (`films/hapat/`), which show Claude Code and EffectCraft. Those programs belong to their makers.
 
 | Picture | Artist | Source | Rights |
 | --- | --- | --- | --- |
