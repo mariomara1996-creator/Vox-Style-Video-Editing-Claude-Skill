@@ -2,27 +2,31 @@
 
 # Stil dokumentari (Vox)
 
-Kthe një pyetje që të habit në një film të shkurtër ku pikturat e vjetra lëvizin. Ky është një skill pa pagesë për Claude, me emrin **Paintcut**. Ti jep pyetjen. Ai të ndihmon të bësh një film vertikal prej 30 deri në 45 sekondash për TikTok, Reels ose Shorts: njerëz të prerë nga piktura, harta, një narrator, efekte zanore dhe një fund që lidhet me fillimin.
+Mëso si të shkruash promptin dhe si ta montosh videon në stilin e një dokumentari: figura të prerë nga piktura të vjetra, harta, etiketa, thellësi dhe një narrator. Skill-i për Claude quhet **Paintcut** dhe është pa pagesë. Rezultati është një video vertikale prej 30 deri në 45 sekondash.
 
-**[Instalimi](#instalimi)** · **[Hap pas hapi](#hap-pas-hapi)** · **[Shembuj nga filma](#shembuj-nga-filma-të-vërtetë)** · **[Probleme](#nëse-diçka-nuk-funksionon)**
+**[Shiko filmat](#tre-filma-në-këtë-stil)** · **[Instalimi](#instalimi)** · **[Hap pas hapi](#hap-pas-hapi)** · **[Prompti](#si-ta-shkruash-promptin)** · **[Montazhi](#si-ta-montosh-videon)** · **[Probleme](#nëse-diçka-nuk-funksionon)**
 
 > [!IMPORTANT]
 > **Ky skill kërkon Claude Opus 5.6.** Zgjidhe këtë model para se të fillosh. Në aplikacion e gjen te lista e modeleve, poshtë kutisë së chat-it. Në terminal shkruaj `/model`.
 
+## Tre filma në këtë stil
+
+Kliko mbi një film për ta hapur të plotë, me zë. Filmat janë në anglisht.
+
 <table>
 <tr>
-<td width="33%"><img src="assets/throw.webp" alt="Një burrë nga një pikturë hedh një monedhë në Fontana di Trevi"></td>
-<td width="33%"><img src="assets/numbers.webp" alt="Një mal me monedha, 22 tonë, kthehet në pesëmbëdhjetë makina të kuqe"></td>
-<td width="33%"><img src="assets/glass.webp" alt="Një xham thyhet te vrima në çatinë e Panteonit, pastaj një çift nga një pikturë qëndron në shi"></td>
+<td width="33%"><a href="films/trevi.mp4"><img src="assets/trevi.webp" alt="Pjesë nga filmi për Fontana di Trevi"></a></td>
+<td width="33%"><a href="films/cezari.mp4"><img src="assets/cezari.webp" alt="Pjesë nga filmi për Cezarin"></a></td>
+<td width="33%"><a href="films/panteoni.mp4"><img src="assets/panteoni.webp" alt="Pjesë nga filmi për Panteonin"></a></td>
 </tr>
 <tr>
-<td>Një figurë nga një pikturë e vitit 1850 hedh një monedhë.</td>
-<td>Një numër i madh kthehet në diçka që e përfytyron dot.</td>
-<td>Një vizatim shpjegon idenë, pastaj një pikturë tregon skenën.</td>
+<td align="center"><a href="films/trevi.mp4"><b>▶ Trevi</b></a> · 31 sek</td>
+<td align="center"><a href="films/cezari.mp4"><b>▶ Cezari</b></a> · 35 sek</td>
+<td align="center"><a href="films/panteoni.mp4"><b>▶ Panteoni</b></a> · 35 sek</td>
 </tr>
 </table>
 
-Këto janë pjesë pa zë nga dy filma të përfunduar. Skill-i u shkrua sipas mënyrës si u bënë ata.
+Filmat u bënë para këtij skill-i. Skill-i u shkrua sipas mënyrës si u montuan ata.
 
 ## Instalimi
 
@@ -67,11 +71,11 @@ claude plugin install paintcut@paintcut
 <td width="50%" valign="top"><img src="assets/icons/hapi-4.svg" width="150" alt="Hapi 4"><br><b>4. Zgjidh zërin</b><br>Për shqip, regjistro zërin tënd. Zëri vjen para animimit, sepse çdo figurë lëviz sipas fjalëve.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/icons/hapi-5.svg" width="150" alt="Hapi 5"><br><b>5. Kërko filmin</b><br>Jep një pyetje të vetme dhe kërko skenarin përpara.</td>
+<td width="50%" valign="top"><img src="assets/icons/hapi-5.svg" width="150" alt="Hapi 5"><br><b>5. Kërko filmin</b><br>Plotëso <a href="#si-ta-shkruash-promptin">promptin</a> dhe kërko skenarin përpara.</td>
 <td width="50%" valign="top"><img src="assets/icons/hapi-6.svg" width="150" alt="Hapi 6"><br><b>6. Lexo skenarin</b><br>Ndrysho fjalitë tani. Më vonë duhet regjistrim i ri dhe kohë të reja për skenat.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/icons/hapi-7.svg" width="150" alt="Hapi 7"><br><b>7. Shiko draftin</b><br>Thuaj me fjalë të thjeshta çfarë nuk shkon.</td>
+<td width="50%" valign="top"><img src="assets/icons/hapi-7.svg" width="150" alt="Hapi 7"><br><b>7. Shiko draftin</b><br><a href="#si-ta-montosh-videon">Korrigjo montazhin</a>, skenë pas skene.</td>
 <td width="50%" valign="top"><img src="assets/icons/hapi-8.svg" width="150" alt="Hapi 8"><br><b>8. Posto filmin</b><br>Vendos kreditet dhe, nëse zëri është AI, ndiz etiketën AI.</td>
 </tr>
 </table>
@@ -90,68 +94,62 @@ claude plugin install paintcut@paintcut
 
 Pasi të lidhet EffectCraft, hap një sesion të ri në të njëjtin folder, që Claude ta shohë. Në terminal, mbyll Claude Code dhe shkruaj `claude --continue --model claude-opus-5-6`.
 
-### Hapi 5: prompti i filmit
-
-```text
-/paintcut:paintcut
-Bëj një film për këtë pyetje: pse është e pjerrët Kulla e Pizës?
-
-Narratori në shqip. Zërin do ta regjistroj vetë.
-Në fund shkruaj "Na ndiq për më shumë".
-Më trego skenarin dhe burimet para se të fillosh animimin.
-```
-
-### Hapi 7: si të korrigjosh
-
-- "Monedhat duken si spam. Përdor më pak."
-- "Pjesën e mesit nuk e kuptoj. Bëje më të thjeshtë."
-- "Krahu i burrit shkëputet kur hedh monedhën."
-- "Bëje kuadrin e fundit njësoj si të parin."
-
 ### Hapi 8: çfarë merr
 
 Videon MP4, projektin e EffectCraft që mund ta ndryshosh, listën e burimeve dhe një rresht me kreditet për poshtë postimit.
 
-## Shembuj nga filma të vërtetë
+## Si ta shkruash promptin
 
-Këto kuadro janë nga filma për Romën, në të njëjtin stil. Shiko si secili nis nga një gjë e çuditshme, jo nga një temë.
+Kopjo këtë prompt dhe ndrysho vetëm pjesët në kllapa. Çdo rresht kontrollon një pjesë të videos.
 
-<table>
-<tr>
-<td width="33%"><img src="assets/film-trevi.jpg" alt="Monedha të mëdha bien para Fontana di Trevi"></td>
-<td width="33%"><img src="assets/film-cezari.jpg" alt="Busti i Cezarit në sfond të kuq, i shënuar me një X"></td>
-<td width="33%"><img src="assets/film-panteoni.jpg" alt="Vrima në çatinë e Panteonit, me vija të kuqe që tregojnë të çarat"></td>
-</tr>
-<tr>
-<td><b>22 tonë monedha</b><br>Ndjenja: dua të kthehem atje.<br>Truku: 22 tonë bëhen rreth 15 makina.</td>
-<td><b>Dhoma ku vdiq Cezari</b><br>Ndjenja: tradhti.<br>Truku: një fytyrë, një ngjyrë, një X.</td>
-<td><b>I çarë, i hapur, ende në këmbë</b><br>Ndjenja: habi.<br>Truku: vijat e kuqe tregojnë pikërisht të çarat.</td>
-</tr>
-</table>
+```text
+/paintcut:paintcut
+Bëj një video për: [tema jote]
 
-Si ndërtohet një film, me shembullin e Trevit:
+ZËRI: shqip, do ta regjistroj vetë.
+PAMJA: figura të prera nga piktura të vjetra, me buzë letre.
+Sfond me harta dhe letër. Ngjyra: e zezë, krem, e kuqe, e artë.
+KAMERA: lëviz ngadalë në çdo skenë, me shtresa afër dhe larg.
+SHKRIMET: një etiketë për skenë dhe titra të shkurtra poshtë.
+TINGULLI: pa muzikë, një efekt për çdo lëvizje të rëndësishme.
+MADHËSIA: 1080 x 1920, 30 deri në 45 sekonda.
+FUNDI: shkruaj "[teksti yt]". Kuadri i fundit lidhet me të parin.
 
-| Pjesa | Shembulli |
+Më trego skenarin, listën e skenave dhe burimet para animimit.
+```
+
+| Pjesa | Çfarë kontrollon | Mund ta ndryshosh kështu |
+| --- | --- | --- |
+| Zëri | Kush flet dhe në çfarë gjuhe | "Përdor zë AI në anglisht" |
+| Pamja | Figurat, sfondi, ngjyrat | "Sfond të errët dhe vetëm një ngjyrë të fortë" |
+| Kamera | Lëvizja dhe thellësia | "Nis nga larg dhe afrohu te detaji" |
+| Shkrimet | Etiketat dhe titrat | "Pa titra, vetëm etiketa" |
+| Tingulli | Efektet dhe muzika | "Shto muzikë të ulët nga file-i im" |
+| Madhësia | Formati dhe zgjatja | "1080 x 1350" |
+| Fundi | Logoja, teksti, loop-i | "Përdor logo.png te folderi" |
+
+Rreshti i fundit është më i rëndësishmi: fjalët ndryshohen lehtë në skenar, por me vështirësi pas animimit.
+
+## Si ta montosh videon
+
+Shiko draftin në telefon dhe korrigjo një skenë në një kohë. Formula: **numri i skenës + çfarë sheh + çfarë do.**
+
+| Pjesa e montazhit | Çfarë i shkruan Claude |
 | --- | --- |
-| Pyetja | "A e di pse punëtorët i nxjerrin paratë nga kjo fontanë?" |
-| Numri | 22 tonë monedha nga janari deri në shtator 2026 |
-| Numri bëhet send | Rreth 15 makina |
-| Përgjigjja, afër fundit | Paratë shkojnë te Caritas, një organizatë bamirësie |
-| Loop-i | Fjalia e fundit të kthen te pyetja e parë |
+| Kamera | "Në skenën 3 afroje kamerën ngadalë te fytyra." |
+| Thellësia | "Në skenën 2 largoje sfondin dhe afroje figurën." |
+| Prerja | "Buza e figurës është e grisur. Pastroje dhe lër një vijë të hollë letre." |
+| Lëvizja | "Krahu shkëputet kur ngrihet. Rregulloje te supi." |
+| Etiketat | "Etiketa të dalë pikërisht kur thuhet fjala." |
+| Shenjat | "Vizato një rreth të kuq te detaji, vetëm një herë." |
+| Kalimet | "Përdor letrën e grisur vetëm kur ndryshon pjesa." |
+| Ritmi | "Skena 4 zgjat shumë. Shkurtoje në 2 sekonda." |
+| Tingulli | "Ule efektin, që zëri të dëgjohet qartë." |
+| Loop-i | "Bëje kuadrin e fundit njësoj si të parin." |
 
 ## Zëri në shqip
 
 Chatterbox nuk e ka shqipen te [gjuhët që mbështet](https://github.com/resemble-ai/chatterbox#supported-languages) dhe projekti nuk mirëmbahet më. Për një film në shqip, regjistro zërin tënd: mjafton telefoni dhe një dhomë e qetë. Zërin AI përdore për filma në anglisht, italisht ose një gjuhë tjetër të listës.
-
-## Shkruaj një kërkesë më të mirë
-
-| Shto këtë | Shembull |
-| --- | --- |
-| Një pyetje | "Pse jetojnë mace aty ku u vra Cezari?" |
-| Çfarë duhet të ketë patjetër | "Të tregojë një ditë të plotë në jetën e një ushtari" |
-| Zëri | "Do ta regjistroj vetë" ose "përdor zë AI në anglisht" |
-| Fundi | "Përdor logon time, logo.png, dhe shkruaj Na ndiq për më shumë" |
-| Madhësia | "1080 x 1350" (madhësia normale është 1080 x 1920) |
 
 ## Pa Claude Code
 
@@ -159,7 +157,7 @@ Skill-in mund ta shtosh edhe në aplikacionin Claude. Aty shkruan skenarin, list
 
 1. [Shkarko paintcut.zip](https://github.com/mariomara1996-creator/paintcut/raw/main/download/paintcut.zip).
 2. Në Claude hap **Plugins**, pastaj **Add** dhe **Upload plugin**. Nëse sheh **Customize**, hap **Customize**, pastaj **Skills**, **+**, **Create skill**, **Upload a skill**.
-3. Zgjidh Opus 5.6, hap një chat të ri dhe kërko një film.
+3. Zgjidh Opus 5.6, hap një chat të ri dhe bëj paste promptin.
 
 Nëse skill-i del gri, ndiz code execution te **Settings**, në pjesën **Capabilities**.
 
@@ -167,7 +165,7 @@ Nëse skill-i del gri, ndiz code execution te **Settings**, në pjesën **Capabi
 
 | Problemi | Provo këtë |
 | --- | --- |
-| Claude bën një video të zakonshme, pa këtë stil | Fillo me `/paintcut:paintcut`, pastaj shkruaj pyetjen |
+| Claude bën një video të zakonshme, pa këtë stil | Fillo me `/paintcut:paintcut`, pastaj shkruaj promptin |
 | Opus 5.6 nuk del te lista | Përditëso aplikacionin, ose shkruaj `claude update` në terminal |
 | Claude nuk e gjen EffectCraft | Hap një sesion të ri. Në terminal shkruaj `/mcp` dhe kontrollo që `effectcraft` është i lidhur |
 | Zëri AI nuk instalohet | Thuaji Claude të përdorë Python 3.11, ose regjistro zërin vetë |
