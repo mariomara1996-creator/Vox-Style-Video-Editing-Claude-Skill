@@ -1,6 +1,6 @@
-![Stil dokumentari (Vox)](assets/banner-sq.jpg)
+![Vox style video editing](assets/banner-sq.jpg)
 
-# Stil dokumentari (Vox)
+# Vox style video editing
 
 Mëso si të shkruash promptin dhe si ta montosh videon në stilin e një dokumentari: figura historike bardh e zi, pika halftone, harta, letër e grisur, shigjeta dhe e verdha vetëm për të theksuar. Skill-i për Claude quhet **Paintcut** dhe është pa pagesë. Rezultati është një video vertikale prej 30 deri në 45 sekondash.
 
