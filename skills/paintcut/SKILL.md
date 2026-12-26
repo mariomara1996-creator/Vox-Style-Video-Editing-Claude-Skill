@@ -1,9 +1,9 @@
 ---
 name: paintcut
-description: Use when someone wants a short vertical explainer video in a Vox-like documentary style, with moving paper cut-outs from old paintings, maps, depth, a narrator, sound effects and an ending that loops. Needs Claude Opus 5.6.
+description: Use when someone wants a short vertical explainer video in a Vox-like documentary style, with black and white halftone cut-outs of historic photos and paintings, yellow highlights, maps, arrows, paper texture, depth, a narrator, sound effects and an ending that loops. Needs Claude Opus 5.6.
 ---
 
-# Paintcut: short films from old paintings
+# Paintcut: short films from historic pictures
 
 Makes a 30 to 45 second vertical film that answers one surprising question. Paintings, photos and maps are cut into paper layers, and everything moves in depth.
 
@@ -51,6 +51,7 @@ If the message doesn't say, settle these with sensible defaults and state them:
 - Logo, and the call to action (default: "Follow for more").
 - Music (default: none, only voice and sound effects).
 - Size (default: 1080 x 1920, 30 fps).
+- Look (default: black, white and one yellow, described in section 7). If the person names other colours or another look, use theirs.
 
 ## 3. Check the facts
 
@@ -74,15 +75,23 @@ The voice sets every picture's timing. Make about three takes of each line, chec
 
 ## 6. Gather the pictures
 
-- People come from real public-domain paintings, not drawn cartoons. Pick poses that already do the action: bending, throwing, eating.
+- People come from real public-domain photos, paintings, engravings and busts, not drawn cartoons or AI portraits. Prefer a clear face, strong light and a pose that already does the action.
 - Good sources: Wikimedia Commons, The Met Open Access, the National Gallery of Art, the Cleveland Museum of Art. Check the licence of each file, not just the site.
 - Maps come from real map data, such as OpenStreetMap.
 - Log title, artist, source link and licence for every picture as you go.
 
-## 7. Cut everything into layers
+## 7. Set the look, then cut everything into layers
+
+**Default look:** archive pictures printed on paper.
+- **Colours:** ink #0E0E0E, paper #F4F3EE, greys between them, and one yellow, #FFD60A. Every photo, painting and map goes black and white.
+- **Yellow is the highlighter.** Use it for the one thing the viewer should look at: a marker swipe behind a word, a torn block behind a head, an arrow, a ring, a route. If everything is yellow, nothing is.
+- **Halftone:** raise the contrast, then print the picture as round dots at about 45 degrees. On a 1080-wide frame a cell of 6 to 9 pixels reads well. Blend the dots with the grey picture so eyes and mouths stay clear, and look at the face at phone size.
+- **Texture:** fine paper grain and a few folds on light areas, a faint dot field on dark ones.
+- **Torn paper:** rough white edges between dark and light areas, with a small hard shadow.
+
 
 - **Places:** never put moving figures on a flat photo. Split the place into sky, buildings, statues, ground and water. Paint in whatever a layer uncovers. Set each layer at its own distance and correct its size, so the picture lines up when the camera rests.
-- **People:** outline cleanly, add a thin cream paper edge, and brighten dark paintings so all figures share one light. Keep the brush marks and cracks.
+- **People:** outline cleanly, add an even white cut edge and a small offset shadow, and brighten dark pictures so all figures share one light.
 - **Joints:** give each figure a few pivots and bend the picture smoothly around them. EffectCraft's puppet pins or a small Python warp both work. Draw an arm's outline well past the hand, or the hand tears off.
 
 ## 8. Make everything move
@@ -97,11 +106,11 @@ The voice sets every picture's timing. Make about three takes of each line, chec
 
 ## 9. Explain with graphics
 
-- Start wide on a map, land on the place, then cut to the real thing.
-- Routes draw themselves, with a dot at each end.
-- A hand-drawn ring or underline goes on the exact detail as it is said. One at a time.
-- Labels have two lines: a dark bar for the name, a tan slip below for the date or source.
-- Few colours: ink, cream, gold and red. Blue only for water.
+- Maps are dark grey with light streets, or white with grey streets. Start wide on a map, land on the place, then cut to the real thing.
+- Routes draw themselves as dotted yellow lines, with a target dot at each end.
+- A hand-drawn arrow, ring or underline, with an uneven marker line, goes on the exact detail as it is said. One at a time.
+- Titles are heavy, condensed capitals in ink, with a yellow marker swipe behind the key word.
+- Labels have two lines: a black bar with white text for the name, a yellow slip below for the date or source.
 - Light paper grain over the whole picture, changing about 8 times a second.
 - Move through one shot into the next, such as diving into a card. Save paper tears and whips for a change of subject.
 

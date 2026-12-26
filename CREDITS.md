@@ -1,6 +1,6 @@
 # Picture credits
 
-The films in `films/`, their moving previews and the banner come from work made for Roman Wonders, a tour company in Rome. They are here to show the style and are not covered by the MIT licence. The pictures inside them keep their own licences.
+The films in `films/` and their moving previews come from work made for Roman Wonders, a tour company in Rome. They are here to show the style and are not covered by the MIT licence. The pictures inside them keep their own licences.
 
 ## Films
 
@@ -14,14 +14,14 @@ The 22 tons in the Trevi film are coins collected between January and September 
 
 ## Banner
 
+The portraits were cut out, turned black and white and given halftone dots.
+
 | Picture | Artist | Source | Rights |
 | --- | --- | --- | --- |
-| The Death of Caesar, 1804-05 | Vincenzo Camuccini | Wikimedia Commons | Public domain |
-| Cat study, Collection Gugelmann | Gottfried Mind | Swiss National Library, via Wikimedia Commons | Public domain |
-| [Trevi Fountain, Rome, Italy 2, May 2007](https://commons.wikimedia.org/wiki/File:Trevi_Fountain,_Rome,_Italy_2_-_May_2007.jpg), turned into a halftone print | Diliff | Wikimedia Commons | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
-| Map of Rome | | Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) | ODbL |
-
-The coin was drawn.
+| Abraham Lincoln, 8 November 1863 | Alexander Gardner | Wikimedia Commons | Public domain |
+| The Emperor Napoleon in His Study at the Tuileries, 1812 | Jacques-Louis David | National Gallery of Art, Washington | CC0 |
+| Voltaire, 1778 | Jean-Antoine Houdon | National Gallery of Art, Washington | CC0 |
+| Map | | Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) | ODbL |
 
 Licences: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 

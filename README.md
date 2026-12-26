@@ -2,7 +2,7 @@
 
 # Stil dokumentari (Vox)
 
-Mëso si të shkruash promptin dhe si ta montosh videon në stilin e një dokumentari: figura të prerë nga piktura të vjetra, harta, etiketa, thellësi dhe një narrator. Skill-i për Claude quhet **Paintcut** dhe është pa pagesë. Rezultati është një video vertikale prej 30 deri në 45 sekondash.
+Mëso si të shkruash promptin dhe si ta montosh videon në stilin e një dokumentari: figura historike bardh e zi, pika halftone, harta, letër e grisur, shigjeta dhe e verdha vetëm për të theksuar. Skill-i për Claude quhet **Paintcut** dhe është pa pagesë. Rezultati është një video vertikale prej 30 deri në 45 sekondash.
 
 **[Shiko filmat](#tre-filma-në-këtë-stil)** · **[Instalimi](#instalimi)** · **[Hap pas hapi](#hap-pas-hapi)** · **[Prompti](#si-ta-shkruash-promptin)** · **[Montazhi](#si-ta-montosh-videon)** · **[Probleme](#nëse-diçka-nuk-funksionon)**
 
@@ -26,7 +26,7 @@ Kliko mbi një film për ta hapur të plotë, me zë. Filmat janë në anglisht.
 </tr>
 </table>
 
-Filmat u bënë para këtij skill-i. Skill-i u shkrua sipas mënyrës si u montuan ata.
+Filmat u bënë para këtij skill-i dhe kanë ngjyra të ngrohta. Montazhi është i njëjtë. Prompti më poshtë jep pamjen e re: bardh e zi me të verdhë.
 
 ## Instalimi
 
@@ -107,10 +107,13 @@ Kopjo këtë prompt dhe ndrysho vetëm pjesët në kllapa. Çdo rresht kontrollo
 Bëj një video për: [tema jote]
 
 ZËRI: shqip, do ta regjistroj vetë.
-PAMJA: figura të prera nga piktura të vjetra, me buzë letre.
-Sfond me harta dhe letër. Ngjyra: e zezë, krem, e kuqe, e artë.
+NGJYRAT: vetëm bardh e zi. E verdha #FFD60A vetëm për të theksuar.
+FIGURAT: foto dhe piktura të vërteta historike, të prera si letër,
+bardh e zi, me pika halftone dhe një buzë të bardhë.
+SFONDI: harta të vërteta, letër e grisur dhe teksturë letre.
+SHENJAT: shigjeta, rrathë dhe vija si me marker, një në një kohë.
 KAMERA: lëviz ngadalë në çdo skenë, me shtresa afër dhe larg.
-SHKRIMET: një etiketë për skenë dhe titra të shkurtra poshtë.
+SHKRIMET: titull i trashë, një etiketë për skenë, titra të shkurtra.
 TINGULLI: pa muzikë, një efekt për çdo lëvizje të rëndësishme.
 MADHËSIA: 1080 x 1920, 30 deri në 45 sekonda.
 FUNDI: shkruaj "[teksti yt]". Kuadri i fundit lidhet me të parin.
@@ -121,9 +124,12 @@ Më trego skenarin, listën e skenave dhe burimet para animimit.
 | Pjesa | Çfarë kontrollon | Mund ta ndryshosh kështu |
 | --- | --- | --- |
 | Zëri | Kush flet dhe në çfarë gjuhe | "Përdor zë AI në anglisht" |
-| Pamja | Figurat, sfondi, ngjyrat | "Sfond të errët dhe vetëm një ngjyrë të fortë" |
+| Ngjyrat | Paleta dhe theksi | "Përdor të kuqe në vend të së verdhës" |
+| Figurat | Fotot, prerja, halftone | "Pikat e halftone më të mëdha" |
+| Sfondi | Hartat, letra, tekstura | "Hartë e errët, me rrugë të bardha" |
+| Shenjat | Shigjetat, rrathët, vijat | "Vetëm shigjeta, pa rrathë" |
 | Kamera | Lëvizja dhe thellësia | "Nis nga larg dhe afrohu te detaji" |
-| Shkrimet | Etiketat dhe titrat | "Pa titra, vetëm etiketa" |
+| Shkrimet | Titulli, etiketat dhe titrat | "Pa titra, vetëm etiketa" |
 | Tingulli | Efektet dhe muzika | "Shto muzikë të ulët nga file-i im" |
 | Madhësia | Formati dhe zgjatja | "1080 x 1350" |
 | Fundi | Logoja, teksti, loop-i | "Përdor logo.png te folderi" |
@@ -141,7 +147,10 @@ Shiko draftin në telefon dhe korrigjo një skenë në një kohë. Formula: **nu
 | Prerja | "Buza e figurës është e grisur. Pastroje dhe lër një vijë të hollë letre." |
 | Lëvizja | "Krahu shkëputet kur ngrihet. Rregulloje te supi." |
 | Etiketat | "Etiketa të dalë pikërisht kur thuhet fjala." |
-| Shenjat | "Vizato një rreth të kuq te detaji, vetëm një herë." |
+| Halftone | "Pikat e mbulojnë fytyrën. Bëji më të vogla te sytë." |
+| Theksi | "Ka shumë të verdhë. Lëre vetëm te fjala kryesore." |
+| Shenjat | "Vizato një shigjetë të verdhë te detaji, vetëm një herë." |
+| Harta | "Afroje hartën te qyteti dhe vizato rrugën me pika." |
 | Kalimet | "Përdor letrën e grisur vetëm kur ndryshon pjesa." |
 | Ritmi | "Skena 4 zgjat shumë. Shkurtoje në 2 sekonda." |
 | Tingulli | "Ule efektin, që zëri të dëgjohet qartë." |
